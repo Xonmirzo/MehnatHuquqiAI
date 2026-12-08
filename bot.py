@@ -634,7 +634,7 @@ async def health_check(request):
     return web.Response(text="MehnatHuquqiAI is running")
 
 
-async def main():
+def main():
     app = web.Application()
 
     app.router.add_get("/", health_check)
@@ -670,4 +670,4 @@ async def main():
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    main()
